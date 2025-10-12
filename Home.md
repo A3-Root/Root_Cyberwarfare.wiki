@@ -26,28 +26,28 @@ Root's Cyber Warfare allows players to hack doors, drones, lights, vehicles, GPS
 ### 1. [Home](Home)
 Welcome page with mod overview and key features
 
-### 2. [Player Guide](2-Player-Guide.md)
+### 2. [Player Guide](2-Player-Guide)
 Learn how to use hacking tools and interact with devices in-game
 
-### 3. [Terminal Commands Reference](3-Terminal-Commands.md)
+### 3. [Terminal Commands Reference](3-Terminal-Commands)
 Complete reference for all terminal commands available to players
 
-### 4. [Zeus/Curator Guide](4-Zeus-Guide.md)
+### 4. [Zeus/Curator Guide](4-Zeus-Guide)
 Guide for Zeus/Curator on using dynamic modules to add hackable devices
 
-### 5. [Mission Maker Guide](5-Mission-Maker-Guide.md)
+### 5. [Mission Maker Guide](5-Mission-Maker-Guide)
 Scripting integration and advanced mission-making techniques
 
-### 6. [Configuration Reference](6-Configuration.md)
+### 6. [Configuration Reference](6-Configuration)
 CBA settings and configuration options
 
-### 7. [Custom Device Tutorial](7-Custom-Device-Tutorial.md)
+### 7. [Custom Device Tutorial](7-Custom-Device-Tutorial)
 Step-by-step guide to creating your own custom hackable objects
 
-### 8. [Architecture & Technical Details](8-Architecture.md)
+### 8. [Architecture & Technical Details](8-Architecture)
 Technical documentation on system design and implementation
 
-### 9. [API Reference](9-API-Reference.md)
+### 9. [API Reference](9-API-Reference)
 Complete function documentation for developers
 
 ## Dependencies
