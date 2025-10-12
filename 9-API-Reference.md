@@ -8,44 +8,44 @@ All 39 functions in the mod:
 
 | Function | Category | Location | Documented |
 |----------|----------|----------|------------|
-| Root_fnc_isDeviceAccessible | Core | fn_isDeviceAccessible.sqf | ✅ Below |
-| Root_fnc_initSettings | Core | fn_initSettings.sqf | ℹ️ See source |
-| Root_fnc_cleanupDeviceLinks | Core | fn_cleanupDeviceLinks.sqf | ✅ Below |
-| Root_fnc_createDiaryEntry | Core | fn_createDiaryEntry.sqf | ℹ️ See source |
-| Root_fnc_checkPowerAvailable | Utility | fn_checkPowerAvailable.sqf | ✅ Below |
-| Root_fnc_consumePower | Utility | fn_consumePower.sqf | ✅ Below |
-| Root_fnc_getUserConfirmation | Utility | fn_getUserConfirmation.sqf | ℹ️ See source |
-| Root_fnc_getAccessibleDevices | Utility | fn_getAccessibleDevices.sqf | ✅ Below |
-| Root_fnc_cacheDeviceLinks | Utility | fn_cacheDeviceLinks.sqf | ✅ Below |
-| Root_fnc_removePower | Utility | fn_removePower.sqf | ℹ️ See source |
-| Root_fnc_localSoundBroadcast | Utility | fn_localSoundBroadcast.sqf | ℹ️ See source |
-| Root_fnc_changeDoorState | Devices | fn_changeDoorState.sqf | ✅ Below |
-| Root_fnc_changeLightState | Devices | fn_changeLightState.sqf | ✅ Below |
-| Root_fnc_changeDroneFaction | Devices | fn_changeDroneFaction.sqf | ℹ️ See source |
-| Root_fnc_disableDrone | Devices | fn_disableDrone.sqf | ℹ️ See source |
-| Root_fnc_customDevice | Devices | fn_customDevice.sqf | ℹ️ See source |
-| Root_fnc_listDevicesInSubnet | Devices | fn_listDevicesInSubnet.sqf | ✅ Below |
-| Root_fnc_changeVehicleParams | Devices | fn_changeVehicleParams.sqf | ℹ️ See source |
-| Root_fnc_gpsTrackerServer | GPS | fn_gpsTrackerServer.sqf | ✅ Below |
-| Root_fnc_gpsTrackerClient | GPS | fn_gpsTrackerClient.sqf | ✅ Below |
-| Root_fnc_aceAttachGPSTracker | GPS | fn_aceAttachGPSTracker.sqf | ✅ Below |
-| Root_fnc_disableGPSTracker | GPS | fn_disableGPSTracker.sqf | ℹ️ See source |
-| Root_fnc_disableGPSTrackerServer | GPS | fn_disableGPSTrackerServer.sqf | ℹ️ See source |
-| Root_fnc_displayGPSPosition | GPS | fn_displayGPSPosition.sqf | ℹ️ See source |
-| Root_fnc_searchForGPSTracker | GPS | fn_searchForGPSTracker.sqf | ℹ️ See source |
-| Root_fnc_revealLaptopLocations | GPS | fn_revealLaptopLocations.sqf | ℹ️ See source |
-| Root_fnc_downloadDatabase | Database | fn_downloadDatabase.sqf | ✅ Below |
-| Root_fnc_addHackingToolsZeus | Zeus | fn_addHackingToolsZeus.sqf | ℹ️ See source |
-| Root_fnc_addHackingToolsZeusMain | Zeus | fn_addHackingToolsZeusMain.sqf | ✅ Below |
-| Root_fnc_addDeviceZeus | Zeus | fn_addDeviceZeus.sqf | ℹ️ See source |
-| Root_fnc_addDeviceZeusMain | Zeus | fn_addDeviceZeusMain.sqf | ✅ Below |
-| Root_fnc_addGPSTrackerZeus | Zeus | fn_addGPSTrackerZeus.sqf | ℹ️ See source |
-| Root_fnc_addGPSTrackerZeusMain | Zeus | fn_addGPSTrackerZeusMain.sqf | ✅ Below |
-| Root_fnc_addVehicleZeus | Zeus | fn_addVehicleZeus.sqf | ℹ️ See source |
-| Root_fnc_addVehicleZeusMain | Zeus | fn_addVehicleZeusMain.sqf | ✅ Below |
-| Root_fnc_addDatabaseZeus | Zeus | fn_addDatabaseZeus.sqf | ℹ️ See source |
-| Root_fnc_addDatabaseZeusMain | Zeus | fn_addDatabaseZeusMain.sqf | ✅ Below |
-| Root_fnc_modifyPowerZeus | Zeus | fn_modifyPowerZeus.sqf | ℹ️ See source |
+| Root_fnc_isDeviceAccessible | Core | fn_isDeviceAccessible.sqf:1 | ✅ Below |
+| Root_fnc_initSettings | Core | fn_initSettings.sqf:1 | ℹ️ See source |
+| Root_fnc_cleanupDeviceLinks | Core | fn_cleanupDeviceLinks.sqf:1 | ✅ Below |
+| Root_fnc_createDiaryEntry | Core | fn_createDiaryEntry.sqf:1 | ℹ️ See source |
+| Root_fnc_checkPowerAvailable | Utility | fn_checkPowerAvailable.sqf:1 | ✅ Below |
+| Root_fnc_consumePower | Utility | fn_consumePower.sqf:1 | ✅ Below |
+| Root_fnc_getUserConfirmation | Utility | fn_getUserConfirmation.sqf:1 | ℹ️ See source |
+| Root_fnc_getAccessibleDevices | Utility | fn_getAccessibleDevices.sqf:1 | ✅ Below |
+| Root_fnc_cacheDeviceLinks | Utility | fn_cacheDeviceLinks.sqf:1 | ✅ Below |
+| Root_fnc_removePower | Utility | fn_removePower.sqf:1 | ℹ️ See source |
+| Root_fnc_localSoundBroadcast | Utility | fn_localSoundBroadcast.sqf:1 | ℹ️ See source |
+| Root_fnc_changeDoorState | Devices | fn_changeDoorState.sqf:1 | ✅ Below |
+| Root_fnc_changeLightState | Devices | fn_changeLightState.sqf:1 | ✅ Below |
+| Root_fnc_changeDroneFaction | Devices | fn_changeDroneFaction.sqf:1 | ℹ️ See source |
+| Root_fnc_disableDrone | Devices | fn_disableDrone.sqf:1 | ℹ️ See source |
+| Root_fnc_customDevice | Devices | fn_customDevice.sqf:1 | ℹ️ See source |
+| Root_fnc_listDevicesInSubnet | Devices | fn_listDevicesInSubnet.sqf:1 | ✅ Below |
+| Root_fnc_changeVehicleParams | Devices | fn_changeVehicleParams.sqf:1 | ℹ️ See source |
+| Root_fnc_gpsTrackerServer | GPS | fn_gpsTrackerServer.sqf:1 | ✅ Below |
+| Root_fnc_gpsTrackerClient | GPS | fn_gpsTrackerClient.sqf:1 | ✅ Below |
+| Root_fnc_aceAttachGPSTracker | GPS | fn_aceAttachGPSTracker.sqf:1 | ✅ Below |
+| Root_fnc_disableGPSTracker | GPS | fn_disableGPSTracker.sqf:1 | ℹ️ See source |
+| Root_fnc_disableGPSTrackerServer | GPS | fn_disableGPSTrackerServer.sqf:1 | ℹ️ See source |
+| Root_fnc_displayGPSPosition | GPS | fn_displayGPSPosition.sqf:1 | ℹ️ See source |
+| Root_fnc_searchForGPSTracker | GPS | fn_searchForGPSTracker.sqf:1 | ℹ️ See source |
+| Root_fnc_revealLaptopLocations | GPS | fn_revealLaptopLocations.sqf:1 | ℹ️ See source |
+| Root_fnc_downloadDatabase | Database | fn_downloadDatabase.sqf:1 | ✅ Below |
+| Root_fnc_addHackingToolsZeus | Zeus | fn_addHackingToolsZeus.sqf:1 | ℹ️ See source |
+| Root_fnc_addHackingToolsZeusMain | Zeus | fn_addHackingToolsZeusMain.sqf:1 | ✅ Below |
+| Root_fnc_addDeviceZeus | Zeus | fn_addDeviceZeus.sqf:1 | ℹ️ See source |
+| Root_fnc_addDeviceZeusMain | Zeus | fn_addDeviceZeusMain.sqf:1 | ✅ Below |
+| Root_fnc_addGPSTrackerZeus | Zeus | fn_addGPSTrackerZeus.sqf:1 | ℹ️ See source |
+| Root_fnc_addGPSTrackerZeusMain | Zeus | fn_addGPSTrackerZeusMain.sqf:1 | ✅ Below |
+| Root_fnc_addVehicleZeus | Zeus | fn_addVehicleZeus.sqf:1 | ℹ️ See source |
+| Root_fnc_addVehicleZeusMain | Zeus | fn_addVehicleZeusMain.sqf:1 | ✅ Below |
+| Root_fnc_addDatabaseZeus | Zeus | fn_addDatabaseZeus.sqf:1 | ℹ️ See source |
+| Root_fnc_addDatabaseZeusMain | Zeus | fn_addDatabaseZeusMain.sqf:1 | ✅ Below |
+| Root_fnc_modifyPowerZeus | Zeus | fn_modifyPowerZeus.sqf:1 | ℹ️ See source |
 | XEH_preInit | Init | XEH_preInit.sqf | ℹ️ See source |
 | XEH_postInit | Init | XEH_postInit.sqf | ℹ️ See source |
 
@@ -59,7 +59,7 @@ All 39 functions in the mod:
 
 Checks if a computer can access a specific device with optional backdoor bypass.
 
-**Location**: `addons/main/functions/core/fn_isDeviceAccessible.sqf`
+**Location**: `addons/main/functions/core/fn_isDeviceAccessible.sqf:1`
 
 **Parameters**:
 | # | Name | Type | Optional | Default | Description |
@@ -97,7 +97,7 @@ private _canAccess = [_laptop, 1, 1234, "/admin_door"] call Root_fnc_isDeviceAcc
 
 Cleans up device links for deleted computers from the link cache.
 
-**Location**: `addons/main/functions/core/fn_cleanupDeviceLinks.sqf`
+**Location**: `addons/main/functions/core/fn_cleanupDeviceLinks.sqf:1`
 
 **Parameters**: None
 
@@ -123,7 +123,7 @@ call Root_fnc_cleanupDeviceLinks;
 
 Checks if sufficient power is available in the laptop battery.
 
-**Location**: `addons/main/functions/utility/fn_checkPowerAvailable.sqf`
+**Location**: `addons/main/functions/utility/fn_checkPowerAvailable.sqf:1`
 
 **Parameters**:
 | # | Name | Type | Optional | Default | Description |
@@ -154,7 +154,7 @@ if ([_laptop, 10] call Root_fnc_checkPowerAvailable) then {
 
 Consumes power from laptop battery and broadcasts via CBA event.
 
-**Location**: `addons/main/functions/utility/fn_consumePower.sqf`
+**Location**: `addons/main/functions/utility/fn_consumePower.sqf:1`
 
 **Parameters**:
 | # | Name | Type | Optional | Default | Description |
@@ -189,7 +189,7 @@ if ([_laptop, 15] call Root_fnc_consumePower) then {
 
 Gets all accessible devices of a specific type for a computer.
 
-**Location**: `addons/main/functions/utility/fn_getAccessibleDevices.sqf`
+**Location**: `addons/main/functions/utility/fn_getAccessibleDevices.sqf:1`
 
 **Parameters**:
 | # | Name | Type | Optional | Default | Description |
@@ -230,7 +230,7 @@ private _drones = [_laptop, 3, "/admin"] call Root_fnc_getAccessibleDevices;
 
 Caches device links for a computer in the link cache hashmap.
 
-**Location**: `addons/main/functions/utility/fn_cacheDeviceLinks.sqf`
+**Location**: `addons/main/functions/utility/fn_cacheDeviceLinks.sqf:1`
 
 **Parameters**:
 | # | Name | Type | Optional | Default | Description |
@@ -264,7 +264,7 @@ private _links = [
 
 Changes the lock state of doors in buildings.
 
-**Location**: `addons/main/functions/devices/fn_changeDoorState.sqf`
+**Location**: `addons/main/functions/devices/fn_changeDoorState.sqf:1`
 
 **Parameters**:
 | # | Name | Type | Optional | Default | Description |
@@ -300,7 +300,7 @@ Changes the lock state of doors in buildings.
 
 Changes the state of a light or all accessible lights.
 
-**Location**: `addons/main/functions/devices/fn_changeLightState.sqf`
+**Location**: `addons/main/functions/devices/fn_changeLightState.sqf:1`
 
 **Parameters**:
 | # | Name | Type | Optional | Default | Description |
@@ -335,7 +335,7 @@ Changes the state of a light or all accessible lights.
 
 Lists all accessible devices in the subnet for a computer.
 
-**Location**: `addons/main/functions/devices/fn_listDevicesInSubnet.sqf`
+**Location**: `addons/main/functions/devices/fn_listDevicesInSubnet.sqf:1`
 
 **Parameters**:
 | # | Name | Type | Optional | Default | Description |
@@ -389,7 +389,7 @@ Vehicles:
 
 Server-side GPS tracker handler - manages tracking state and completion.
 
-**Location**: `addons/main/functions/gps/fn_gpsTrackerServer.sqf`
+**Location**: `addons/main/functions/gps/fn_gpsTrackerServer.sqf:1`
 
 **Parameters**:
 | # | Name | Type | Optional | Default | Description |
@@ -433,7 +433,7 @@ Server-side GPS tracker handler - manages tracking state and completion.
 
 Client-side GPS tracker visualization - creates and updates map marker.
 
-**Location**: `addons/main/functions/gps/fn_gpsTrackerClient.sqf`
+**Location**: `addons/main/functions/gps/fn_gpsTrackerClient.sqf:1`
 
 **Parameters**:
 | # | Name | Type | Optional | Default | Description |
@@ -471,7 +471,7 @@ Client-side GPS tracker visualization - creates and updates map marker.
 
 Unified ACE interaction handler to attach a GPS tracker to any target (object, vehicle, or self).
 
-**Location**: `addons/main/functions/gps/fn_aceAttachGPSTracker.sqf`
+**Location**: `addons/main/functions/gps/fn_aceAttachGPSTracker.sqf:1`
 
 **Parameters**:
 | # | Name | Type | Optional | Default | Description |
@@ -522,7 +522,7 @@ Unified ACE interaction handler to attach a GPS tracker to any target (object, v
 
 Downloads a database file to the computer's filesystem.
 
-**Location**: `addons/main/functions/database/fn_downloadDatabase.sqf`
+**Location**: `addons/main/functions/database/fn_downloadDatabase.sqf:1`
 
 **Parameters**:
 | # | Name | Type | Optional | Default | Description |
@@ -562,7 +562,7 @@ Downloads a database file to the computer's filesystem.
 
 Server-side function to install hacking tools on a computer.
 
-**Location**: `addons/main/functions/zeus/fn_addHackingToolsZeusMain.sqf`
+**Location**: `addons/main/functions/zeus/fn_addHackingToolsZeusMain.sqf:1`
 
 **Parameters**:
 | # | Name | Type | Optional | Default | Description |
@@ -599,7 +599,7 @@ Server-side function to install hacking tools on a computer.
 
 Server-side function to add a hackable device to the network.
 
-**Location**: `addons/main/functions/zeus/fn_addDeviceZeusMain.sqf`
+**Location**: `addons/main/functions/zeus/fn_addDeviceZeusMain.sqf:1`
 
 **Parameters**:
 | # | Name | Type | Optional | Default | Description |
@@ -635,7 +635,7 @@ Server-side function to add a hackable device to the network.
 
 Server-side function to add a GPS tracker to the network.
 
-**Location**: `addons/main/functions/zeus/fn_addGPSTrackerZeusMain.sqf`
+**Location**: `addons/main/functions/zeus/fn_addGPSTrackerZeusMain.sqf:1`
 
 **Parameters**:
 | # | Name | Type | Optional | Default | Description |
@@ -667,7 +667,7 @@ Server-side function to add a GPS tracker to the network.
 
 Server-side function to add a hackable vehicle to the network.
 
-**Location**: `addons/main/functions/zeus/fn_addVehicleZeusMain.sqf`
+**Location**: `addons/main/functions/zeus/fn_addVehicleZeusMain.sqf:1`
 
 **Parameters**:
 | # | Name | Type | Optional | Default | Description |
@@ -699,7 +699,7 @@ Server-side function to add a hackable vehicle to the network.
 
 Server-side function to add a hackable database/file to the network.
 
-**Location**: `addons/main/functions/zeus/fn_addDatabaseZeusMain.sqf`
+**Location**: `addons/main/functions/zeus/fn_addDatabaseZeusMain.sqf:1`
 
 **Parameters**: (Complex - see Mission Maker Guide for simplified wrapper)
 
