@@ -20,7 +20,7 @@ The mod supports the following hackable devices:
 | **Vehicles** | Cars, tanks, aircraft - manipulate fuel, speed, brakes, lights, engine, alarms | `vehicle` |
 | **Databases** | Downloadable files with optional code execution | `download` |
 | **Custom Devices** | User-defined devices with SQF scripting | `custom` |
-| **GPS Trackers** | Real-time position tracking with map markers | `gpstrack` |
+| **GPS Trackers** | Real-time position tracking with map markers; covert trackers reached by an 8-character identifier | `gpstrack` |
 | **Power Grids** | Generator-controlled lights in radius | `powergrid` |
 
 Beyond controlling devices, hacking-tools-equipped laptops also gain:
@@ -53,7 +53,7 @@ Topics covered:
 - All Zeus modules with detailed parameters
 - Adding hacking tools to laptops, registering laptops as hackable stations
 - Registering hackable doors, lights, vehicles, files, trackers, custom devices
-- Cipher Tools module and Clear Broken Device Links maintenance module
+- Cipher Tools module, Clear Broken Device Links maintenance module, and the Hidden Trackers roster
 - Access control (public vs private devices)
 - Common workflows and troubleshooting
 
@@ -75,6 +75,15 @@ Topics covered:
 - Module synchronization (laptops, devices, public access)
 - Best practices for mission design
 - Example mission setup walkthrough
+
+**[Cryptography Guide](Cryptography-Guide)** - Plant and break encrypted intel
+
+Topics covered:
+- The `crypto` and `crack` commands and their desktop equivalents
+- All 13 supported ciphers and their options
+- Loading intercepted mail and chat straight into the Cryptography app
+- Encrypting intel from Eden, Zeus, or a script
+- Troubleshooting missing tools, wrong keys, and permission errors
 
 **[API Reference](API-Reference)** - Complete function reference for scripters
 
@@ -98,11 +107,13 @@ Topics covered:
 **[Configuration](Configuration)** - CBA settings reference
 
 Topics covered:
-- All 15 CBA settings with defaults
+- All CBA settings with defaults
 - Power cost settings (5 settings)
-- GPS settings (5 settings)
+- GPS settings (6 settings)
 - Cleanup settings (3 settings)
-- Rubberducky settings (2 settings)
+- Rubberducky settings (3 settings)
+- Device module settings (which laptops device modules list)
+- Desktop and audio settings (intro video, drive sounds)
 - Configuration best practices
 - Mission parameter overrides
 
